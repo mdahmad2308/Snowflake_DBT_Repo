@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: raw_source
+    database: SCD_DB
+    schema: SCD_SCHEMA
+    tables:
+      - name: DIM_CUSTOMER
+
+models:
+    - name: my_first_model
+      description: "This is my first dbt model"

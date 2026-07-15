@@ -1,0 +1,17 @@
+version: 2
+
+sources:
+  - name: sample_data
+    database: SNOWFLAKE_SAMPLE_DATA
+    schema: TPCDS_SF10TCL
+    tables:
+      - name: customer
+      - name: store_sales
+      - name: date_dim
+      - name: store
+
+  - name: scd_source
+    database: SCD_DB
+    schema: PUBLIC
+    tables:
+      - name: transactions
